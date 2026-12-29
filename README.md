@@ -1,2 +1,2 @@
-# cancer-
+# cancer🦀
 Ai buatan mahasiswa 
